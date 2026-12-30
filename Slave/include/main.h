@@ -54,8 +54,8 @@ Adafruit_INA219 I2C_B_INA219_N(0x4D);
 Adafruit_INA219 I2C_B_INA219_O(0x4E);
 Adafruit_INA219 I2C_B_INA219_P(0x4F);
 //Wifi Credentials
-const char * SSID = "Avrupa";
-const char * Password = "0749230994";
+const char * SSID = "YOUR_WIFI_NAME";
+const char * Password = "YOUR_WIFI_PASSWORD";
 
 const char * Gateway_IP_Adress = "192.168.0.254";
 //Task handle

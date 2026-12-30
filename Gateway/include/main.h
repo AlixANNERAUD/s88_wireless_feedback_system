@@ -24,8 +24,8 @@ const char * Slave_IP_Adress[NUMBER_SLAVE] = {"192.168.0.101", "192.168.0.102"};
 unsigned int Slave_Input_Register[NUMBER_SLAVE];
 
 //WiFi network credentials
-const char * SSID = "Avrupa";
-const char * Password = "0749230994";
+const char * SSID = "YOUR_WIFI_NAME";
+const char * Password = "YOUR_WIFI_PASSWORD";
 
 //Prototypes Of Functions
 void Scan_Slave(void *pvParameters);
